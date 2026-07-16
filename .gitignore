@@ -1,0 +1,15 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Build
+build/
+*.o
+*.elf
+*.hex
+*.bin
+
+# OS
+.DS_Store
+Thumbs.db
